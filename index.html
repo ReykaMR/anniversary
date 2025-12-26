@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0"
+    />
+    <meta
+      name="description"
+      content="Website spesial untuk merayakan 4 tahun hubungan penuh cinta dan kebahagiaan. Kenangan indah perjalanan cinta kita selama 1,460 hari bersama."
+    />
+    <meta property="og:title" content="4 Tahun Bersamamu - Anniversary Kita" />
+    <meta
+      property="og:description"
+      content="Merayakan 4 tahun penuh cinta, tawa, dan kebahagiaan bersama"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://anniversarykita.com" />
+    <meta
+      property="og:image"
+      content="https://anniversarykita.com/images/og-image.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>"
+    />
+    <title>4 Tahun Bersamamu - Anniversary Kita</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "4 Tahun Anniversary Hubungan",
+        "description": "Perayaan 4 tahun hubungan penuh cinta dan kebahagiaan",
+        "startDate": "2021-12-27",
+        "endDate": "2025-12-27",
+        "location": {
+          "@type": "VirtualLocation",
+          "url": "https://anniversarykita.com"
+        },
+        "organizer": {
+          "@type": "Person",
+          "name": "Anniversary"
+        }
+      }
+    </script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="min-h-screen">
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+    <div
+      id="loading"
+      class="fixed inset-0 bg-gradient-to-br from-pink-100 to-purple-100 flex items-center justify-center z-50"
+      role="alert"
+      aria-live="polite"
+      aria-label="Memuat halaman anniversary"
+    >
+      <div class="text-center">
+        <div class="heart text-6xl text-pink-500 mb-6" aria-hidden="true">
+          ❤
+        </div>
+        <p class="dancing-font text-3xl text-pink-600">Loading...</p>
+        <div
+          class="mt-8 w-48 h-1 bg-pink-200 rounded-full overflow-hidden mx-auto"
+          role="progressbar"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuetext="Loading anniversary website"
+        >
+          <div
+            id="loadingBar"
+            class="h-full bg-gradient-to-r from-pink-500 to-purple-500 rounded-full"
+            style="width: 0%"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="particles-js" aria-hidden="true"></div>
+
+    <div class="fixed inset-0 overflow-hidden z-0" aria-hidden="true">
+      <div class="floating-hearts">
+        <i
+          class="fas fa-heart"
+          style="top: 10%; left: 5%; animation-delay: 0s"
+        ></i>
+        <i
+          class="fas fa-heart"
+          style="top: 20%; right: 10%; animation-delay: 1s"
+        ></i>
+        <i
+          class="fas fa-heart"
+          style="top: 40%; left: 15%; animation-delay: 2s"
+        ></i>
+        <i
+          class="fas fa-heart"
+          style="top: 60%; right: 5%; animation-delay: 3s"
+        ></i>
+        <i
+          class="fas fa-heart"
+          style="top: 80%; left: 10%; animation-delay: 4s"
+        ></i>
+      </div>
+    </div>
+
+    <div class="content">
+      <header class="relative z-10 py-12 md:py-20 px-4 text-center">
+        <div class="max-w-5xl mx-auto">
+          <div
+            class="heart text-5xl md:text-6xl text-pink-500 mb-4 md:mb-6"
+            aria-hidden="true"
+          >
+            ❤
+          </div>
+          <h1
+            class="dancing-font text-4xl md:text-7xl lg:text-8xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-500 mb-4 md:mb-6 fade-in text-responsive-xl"
+            id="main-content"
+          >
+            4 Tahun Bersamamu
+          </h1>
+          <p
+            class="text-lg md:text-2xl text-gray-600 mb-8 md:mb-10 fade-in"
+            style="transition-delay: 0.2s"
+          >
+            Merayakan 1,460 hari penuh cinta, tawa, dan kebahagiaan bersama
+          </p>
+
+          <div
+            id="countdown"
+            class="flex flex-wrap justify-center gap-3 md:gap-4 mb-12 md:mb-16 stagger-animation px-4"
+            aria-live="polite"
+            aria-label="Countdown menuju anniversary"
+          >
+            <div
+              class="bg-white/90 backdrop-blur-sm rounded-xl shadow-xl p-4 md:p-6 w-20 md:w-28 zoom-in"
+            >
+              <div
+                id="days"
+                class="text-3xl md:text-4xl font-bold text-pink-600"
+              >
+                00
+              </div>
+              <div class="text-xs md:text-sm text-gray-500 mt-1 md:mt-2">
+                Hari
+              </div>
+            </div>
+            <div
+              class="bg-white/90 backdrop-blur-sm rounded-xl shadow-xl p-4 md:p-6 w-20 md:w-28 zoom-in"
+              style="transition-delay: 0.1s"
+            >
+              <div
+                id="hours"
+                class="text-3xl md:text-4xl font-bold text-pink-600"
+              >
+                00
+              </div>
+              <div class="text-xs md:text-sm text-gray-500 mt-1 md:mt-2">
+                Jam
+              </div>
+            </div>
+            <div
+              class="bg-white/90 backdrop-blur-sm rounded-xl shadow-xl p-4 md:p-6 w-20 md:w-28 zoom-in"
+              style="transition-delay: 0.2s"
+            >
+              <div
+                id="minutes"
+                class="text-3xl md:text-4xl font-bold text-pink-600"
+              >
+                00
+              </div>
+              <div class="text-xs md:text-sm text-gray-500 mt-1 md:mt-2">
+                Menit
+              </div>
+            </div>
+            <div
+              class="bg-white/90 backdrop-blur-sm rounded-xl shadow-xl p-4 md:p-6 w-20 md:w-28 zoom-in"
+              style="transition-delay: 0.3s"
+            >
+              <div
+                id="seconds"
+                class="text-3xl md:text-4xl font-bold text-pink-600"
+              >
+                00
+              </div>
+              <div class="text-xs md:text-sm text-gray-500 mt-1 md:mt-2">
+                Detik
+              </div>
+            </div>
+          </div>
+
+          <div class="mobile-menu flex justify-center gap-4 mb-8">
+            <button
+              onclick="scrollToSection('video-section')"
+              class="bg-pink-500 hover:bg-pink-600 text-white text-sm font-semibold py-2 px-4 rounded-full transition duration-300"
+              aria-label="Scroll ke bagian video"
+            >
+              <i class="fas fa-video mr-2"></i>Video
+            </button>
+            <button
+              onclick="scrollToSection('gallery-section')"
+              class="bg-purple-500 hover:bg-purple-600 text-white text-sm font-semibold py-2 px-4 rounded-full transition duration-300"
+              aria-label="Scroll ke bagian galeri foto"
+            >
+              <i class="fas fa-images mr-2"></i>Galeri
+            </button>
+            <button
+              onclick="scrollToSection('timeline-section')"
+              class="bg-blue-500 hover:bg-blue-600 text-white text-sm font-semibold py-2 px-4 rounded-full transition duration-300"
+              aria-label="Scroll ke bagian timeline hubungan"
+            >
+              <i class="fas fa-history mr-2"></i>Timeline
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <section id="video-section" class="relative z-10 py-12 md:py-20 px-4">
+        <div class="max-w-6xl mx-auto">
+          <h2
+            class="dancing-font text-3xl md:text-5xl text-center text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-500 mb-4 fade-in text-responsive-lg"
+          >
+            Video Perjalanan Kita
+          </h2>
+          <p
+            class="text-lg md:text-xl text-center text-gray-600 mb-8 md:mb-12 fade-in"
+            style="transition-delay: 0.2s"
+          >
+            Lihat kembali momen-momen indah perjalanan cinta kita selama 4 tahun
+          </p>
+
+          <div class="video-container portrait-fixed zoom-in mx-2 md:mx-0">
+            <video
+              id="relationshipVideo"
+              class="w-full h-full object-contain rounded-2xl"
+              controls
+              playsinline
+              preload="metadata"
+              poster="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTI4MCIgaGVpZ2h0PSI3MjAiIHZpZXdCb3g9IjAgMCAxMjgwIDcyMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ2JhY2tncm91bmQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0VDNDg5OSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM4QjVDRjYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSIxMjgwIiBoZWlnaHQ9IjcyMCIgZmlsbD0idXJsKCNnYmFja2dyb3VuZCkiLz4KICA8Y2lyY2xlIGN4PSI2NDAiIGN5PSIzNjAiIHI9IjkwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMjUpIi8+CiAgPHBvbHlnb24gcG9pbnRzPSI2MTAsMzAwIDYxMCw0MjAgNzAwLDM2MCIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg=="
+              aria-label="Video perjalanan hubungan selama 4 tahun"
+            >
+              <source src="videos/kita.mp4" type="video/mp4" />
+              Browser Anda tidak mendukung elemen video.
+            </video>
+          </div>
+
+          <div class="mt-6 md:mt-8 text-center px-4">
+            <p class="text-gray-500 italic text-sm md:text-base">
+              "Setiap frame dalam video ini adalah cerita tentang kita, tentang
+              cinta yang tumbuh dan berkembang setiap harinya."
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="gallery-section"
+        class="relative z-10 py-12 md:py-20 px-4 bg-gradient-to-b from-white to-pink-50"
+      >
+        <div class="max-w-6xl mx-auto">
+          <h2
+            class="dancing-font text-3xl md:text-5xl text-center text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-500 mb-4 fade-in text-responsive-lg"
+          >
+            Album Kenangan
+          </h2>
+          <p
+            class="text-lg md:text-xl text-center text-gray-600 mb-8 md:mb-12 fade-in"
+            style="transition-delay: 0.2s"
+          >
+            Setiap foto adalah cerita, setiap memori adalah harta
+          </p>
+
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 stagger-animation px-2 md:px-0"
+          >
+            <div class="photo-frame group slide-in-left">
+              <div class="h-60 md:h-72 relative overflow-hidden">
+                <img
+                  src="images/hari_pertama.jpg"
+                  alt="Foto kenangan pertemuan pertama kita di taman bunga"
+                  class="gallery-img"
+                  loading="lazy"
+                />
+                <div class="img-overlay">
+                  <i
+                    class="fas fa-heart text-white text-6xl md:text-8xl pulse absolute"
+                    aria-hidden="true"
+                  ></i>
+                  <span
+                    class="text-white text-xl md:text-2xl dancing-font z-10 px-4 text-center"
+                    >Pertemuan Pertama</span
+                  >
+                </div>
+              </div>
+              <div class="p-4 md:p-6">
+                <h3
+                  class="text-lg md:text-xl font-semibold text-pink-700 mb-2 md:mb-3"
+                >
+                  Hari Pertama
+                </h3>
+                <p class="text-gray-600 text-sm md:text-base">
+                  Saat pertama kali mata kita bertemu, dunia seakan berhenti.
+                  Senyumanmu adalah awal dari segalanya.
+                </p>
+                <div class="mt-3 md:mt-4 text-xs md:text-sm text-pink-500">
+                  <i class="far fa-calendar mr-1 md:mr-2"></i>18 Oktober 2021
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="photo-frame group fade-in"
+              style="transition-delay: 0.2s"
+            >
+              <div class="h-60 md:h-72 relative overflow-hidden">
+                <img
+                  src="images/malam_tak_terlupakan.jpg"
+                  alt="Foto kenangan kencan pertama kita di restoran romantis"
+                  class="gallery-img"
+                  loading="lazy"
+                />
+                <div class="img-overlay">
+                  <i
+                    class="fas fa-glass-cheers text-white text-6xl md:text-8xl spin absolute"
+                    aria-hidden="true"
+                  ></i>
+                  <span
+                    class="text-white text-xl md:text-2xl dancing-font z-10 px-4 text-center"
+                    >Kencan Pertama</span
+                  >
+                </div>
+              </div>
+              <div class="p-4 md:p-6">
+                <h3
+                  class="text-lg md:text-xl font-semibold text-pink-700 mb-2 md:mb-3"
+                >
+                  Malam Tak Terlupakan
+                </h3>
+                <p class="text-gray-600 text-sm md:text-base">
+                  Malam pertama kita berdua, dengan tawa, cerita, dan
+                  janji-janji manis yang tak pernah terlupakan.
+                </p>
+                <div class="mt-3 md:mt-4 text-xs md:text-sm text-pink-500">
+                  <i class="far fa-calendar mr-1 md:mr-2"></i>8 Februari 2022
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="photo-frame group slide-in-right"
+              style="transition-delay: 0.4s"
+            >
+              <div class="h-60 md:h-72 relative overflow-hidden">
+                <img
+                  src="images/petualangan_cinta.jpg"
+                  alt="Foto kenangan liburan bersama kita di pantai"
+                  class="gallery-img"
+                  loading="lazy"
+                />
+                <div class="img-overlay">
+                  <i
+                    class="fas fa-umbrella-beach text-white text-6xl md:text-8xl bounce absolute"
+                    aria-hidden="true"
+                  ></i>
+                  <span
+                    class="text-white text-xl md:text-2xl dancing-font z-10 px-4 text-center"
+                    >Liburan Bersama</span
+                  >
+                </div>
+              </div>
+              <div class="p-4 md:p-6">
+                <h3
+                  class="text-lg md:text-xl font-semibold text-pink-700 mb-2 md:mb-3"
+                >
+                  Petualangan Cinta
+                </h3>
+                <p class="text-gray-600 text-sm md:text-base">
+                  Bersama menjelajahi dunia, membuat kenangan di setiap tempat
+                  yang kita kunjungi.
+                </p>
+                <div class="mt-3 md:mt-4 text-xs md:text-sm text-pink-500">
+                  <i class="far fa-calendar mr-1 md:mr-2"></i>23 Desember 2023
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="relative z-10 py-12 md:py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+          <h2
+            class="dancing-font text-3xl md:text-5xl text-center text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-500 mb-4 fade-in text-responsive-lg"
+          >
+            Surat Cinta Buat Kamu
+          </h2>
+          <p
+            class="text-lg md:text-xl text-center text-gray-600 mb-8 md:mb-12 fade-in"
+            style="transition-delay: 0.2s"
+          >
+            Kata-kata yang ga pernah cukup untuk menggambarkan cintaku padamu
+          </p>
+
+          <div class="love-letter zoom-in mx-2 md:mx-0">
+            <div class="text-center mb-6 md:mb-8">
+              <div
+                class="heart text-3xl md:text-4xl text-pink-500 inline-block"
+                aria-hidden="true"
+              >
+                ❤
+              </div>
+              <h3
+                class="dancing-font text-2xl md:text-3xl text-pink-600 mt-3 md:mt-4"
+              >
+                Untuk Cintaku,
+              </h3>
+            </div>
+
+            <div
+              class="space-y-4 md:space-y-6 text-base md:text-lg text-gray-700 leading-relaxed"
+            >
+              <p>
+                Selamat ulang tahun untuk hubungan kita yang ke-4. Ga kerasa
+                udah 1,460 hari kita bersama, melewati setiap perubahan dan
+                setiap tantangan. Setiap detik bersamamu adalah anugerah yang
+                selalu kusyukuri.
+              </p>
+              <p>
+                Masih teringat jelas hari pertama kita bertemu. Senyumanmu yang
+                membuat jantungku berdetak kencang. Dan sekarang, 4 tahun
+                kemudian, perasaan itu tak pernah berubah. Semakin dalam,
+                semakin kuat, dan semakin berarti.
+              </p>
+              <p>
+                Terima kasih telah menjadi rumah bagi hatiku. Terima kasih untuk
+                semua pengertian, kesabaran, dan cinta yang tak pernah berhenti
+                kamu berikan. Bersamamu, aku belajar arti cinta yang sebenarnya.
+                cinta yang tak hanya tentang perasaan, tapi juga tentang
+                komitmen, pengorbanan, dan pertumbuhan bersama.
+              </p>
+              <p>
+                Di tahun ke-4 ini, aku akan terus mencintaimu lebih dalam, lebih
+                tulus, dan lebih setia. Kamu adalah bagian terindah dari cerita
+                hidupku.
+              </p>
+              <p
+                class="text-right dancing-font text-xl md:text-2xl text-pink-600 mt-6 md:mt-8"
+              >
+                Selamanya milikmu,<br />
+                <span class="text-lg md:text-xl">Yang selalu mencintaimu</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="flex justify-center mt-10 md:mt-12 px-4">
+            <button
+              id="loveMessageBtn"
+              class="bg-gradient-to-r from-pink-500 to-purple-500 hover:from-pink-600 hover:to-purple-600 text-white font-semibold py-3 md:py-4 px-8 md:px-12 rounded-full transition-all duration-300 transform hover:scale-105 pulse shadow-xl touch-button w-full md:w-auto"
+              aria-label="Tampilkan pesan cinta spesial"
+            >
+              <i class="fas fa-heart mr-2 md:mr-3"></i>Klik untuk Pesan Cinta
+              Spesial
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="timeline-section"
+        class="relative z-10 py-12 md:py-20 px-4 bg-gradient-to-b from-white to-pink-50"
+      >
+        <div class="max-w-5xl mx-auto">
+          <h2
+            class="dancing-font text-3xl md:text-5xl text-center text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-500 mb-4 fade-in text-responsive-lg"
+          >
+            Timeline Cinta Kita
+          </h2>
+          <p
+            class="text-lg md:text-xl text-center text-gray-600 mb-10 md:mb-16 fade-in"
+            style="transition-delay: 0.2s"
+          >
+            Jejak-jejak indah perjalanan 4 tahun kita bersama
+          </p>
+
+          <div class="timeline px-2 md:px-0">
+            <div class="timeline-item mb-10 md:mb-16 relative">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div
+                class="timeline-content w-full bg-white rounded-xl shadow-xl p-6 md:p-8 slide-in-left ml-4 md:ml-0"
+              >
+                <h3
+                  class="text-xl md:text-2xl font-bold text-pink-700 mb-2 md:mb-3"
+                >
+                  2021 - Awal Cerita
+                </h3>
+                <p class="text-gray-600 text-sm md:text-base mb-3 md:mb-4">
+                  Semuanya dimulai dengan satu senyuman. Kita belajar mengenal
+                  satu sama lain, menemukan kesamaan, dan mulai menulis bab
+                  pertama cerita kita.
+                </p>
+                <div class="flex items-center text-xs md:text-sm text-pink-500">
+                  <i class="far fa-heart mr-1 md:mr-2"></i>
+                  <span>Momen: Pertemuan pertama, kencan pertama</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item mb-10 md:mb-16 relative">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div
+                class="timeline-content w-full bg-white rounded-xl shadow-xl p-6 md:p-8 slide-in-right ml-4 md:ml-0"
+              >
+                <h3
+                  class="text-xl md:text-2xl font-bold text-purple-700 mb-2 md:mb-3"
+                >
+                  2022 - Menguatkan Ikatan
+                </h3>
+                <p class="text-gray-600 text-sm md:text-base mb-3 md:mb-4">
+                  Tahun dimana kita belajar saling memahami, menerima
+                  kekurangan, dan memperkuat ikatan. Setiap tantangan membuat
+                  kita semakin dekat.
+                </p>
+                <div
+                  class="flex items-center text-xs md:text-sm text-purple-500"
+                >
+                  <i class="fas fa-heart mr-1 md:mr-2"></i>
+                  <span>Momen: Liburan pertama, bertemu keluarga</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item mb-10 md:mb-16 relative">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div
+                class="timeline-content w-full bg-white rounded-xl shadow-xl p-6 md:p-8 slide-in-left ml-4 md:ml-0"
+              >
+                <h3
+                  class="text-xl md:text-2xl font-bold text-pink-700 mb-2 md:mb-3"
+                >
+                  2023 - Cinta yang Matang
+                </h3>
+                <p class="text-gray-600 text-sm md:text-base mb-3 md:mb-4">
+                  Cinta kita semakin matang. Kita mulai memikirkan masa depan
+                  bersama, membangun impian, dan saling mendukung dalam setiap
+                  langkah.
+                </p>
+                <div class="flex items-center text-xs md:text-sm text-pink-500">
+                  <i class="fas fa-heartbeat mr-1 md:mr-2"></i>
+                  <span
+                    >Momen: Pencapaian bersama, menghadapi ujian, rencana masa
+                    depan</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item mb-10 md:mb-16 relative">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div
+                class="timeline-content w-full bg-white rounded-xl shadow-xl p-6 md:p-8 slide-in-right ml-4 md:ml-0"
+              >
+                <h3
+                  class="text-xl md:text-2xl font-bold text-purple-700 mb-2 md:mb-3"
+                >
+                  2024 - Cinta Abadi
+                </h3>
+                <p class="text-gray-600 text-sm md:text-base mb-3 md:mb-4">
+                  Cinta kita sudah seperti udara yang selalu ada. Nyaman, dan
+                  menjadi bagian tak terpisahkan dari hidup.
+                </p>
+                <div
+                  class="flex items-center text-xs md:text-sm text-purple-500"
+                >
+                  <i class="fas fa-infinity mr-1 md:mr-2"></i>
+                  <span
+                    >Momen: Komitmen yang semakin kuat, rencana
+                    selanjutnya</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item mb-10 md:mb-16 relative">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div
+                class="timeline-content w-full bg-white rounded-xl shadow-xl p-6 md:p-8 slide-in-left ml-4 md:ml-0"
+              >
+                <h3
+                  class="text-xl md:text-2xl font-bold text-pink-700 mb-2 md:mb-3"
+                >
+                  2025 - Membangun Masa Depan
+                </h3>
+                <p class="text-gray-600 text-sm md:text-base mb-3 md:mb-4">
+                  Tahun kelima adalah awal dari babak baru. Bersama kita
+                  membangun masa depan yang lebih indah, lebih kuat, dan lebih
+                  penuh cinta.
+                </p>
+                <div class="flex items-center text-xs md:text-sm text-pink-500">
+                  <i class="fas fa-star mr-1 md:mr-2"></i>
+                  <span
+                    >Momen: Anniversary ke-4, perjalanan baru, kebahagiaan yang
+                    terus bertumbuh</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="ucapan-section" class="relative z-10 py-12 md:py-20 px-4">
+        <div class="max-w-5xl mx-auto">
+          <h2
+            class="dancing-font text-3xl md:text-5xl text-center text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-500 mb-4 fade-in text-responsive-lg"
+          >
+            Pesan Rahasia
+          </h2>
+          <p
+            class="text-lg md:text-xl text-center text-gray-600 mb-6 md:mb-8 fade-in"
+            style="transition-delay: 0.2s"
+          >
+            Aku sudah menyiapkan sesuatu buat kamu
+          </p>
+
+          <div class="text-center mb-10 md:mb-12">
+            <div
+              class="heart text-5xl md:text-6xl text-pink-500 inline-block mb-4"
+              aria-hidden="true"
+            >
+              💌
+            </div>
+            <p class="text-gray-700 text-lg md:text-xl mb-8 max-w-3xl mx-auto">
+              Ada surat digital yang sudah aku siapkan. Klik tombol di bawah
+              untuk membuka kejutan
+            </p>
+          </div>
+
+          <div class="mb-10 text-center">
+            <button
+              id="celebrationBtn"
+              class="bg-gradient-to-r from-pink-400 to-purple-400 hover:from-pink-500 hover:to-purple-500 text-white font-semibold py-3 px-6 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg touch-button inline-flex items-center"
+              aria-label="Celebrate before opening love letter"
+            >
+              <i class="fas fa-gift mr-2"></i>Sebelum Buka Pesan Rahasia, klik
+              dulu dong buat Selebrasi wkwkwk.
+            </button>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-8 stagger-animation px-4"
+          >
+            <div
+              class="ucapan-card bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl shadow-xl p-6 md:p-8 w-full max-w-md text-center transform transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="heart text-4xl md:text-5xl text-purple-500 mb-4"
+                aria-hidden="true"
+              >
+                ✨
+              </div>
+              <p class="text-gray-600 mb-6">
+                Ada kejutan dan pesan rahasia buat kamu. Buka dan temuin apa
+                yang udah aku sembunyiin hehehe.
+              </p>
+              <a
+                href="https://ucapan.dariku.my.id/5JXXOFt"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-block bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-semibold py-3 md:py-4 px-8 md:px-10 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg touch-button w-full"
+                aria-label="Buka Pesan Rahasia"
+              >
+                <i class="fas fa-lock-open mr-2"></i>Buka Pesan Rahasia
+              </a>
+            </div>
+          </div>
+
+          <div class="mt-12 pt-8 border-t border-pink-200 text-center">
+            <div class="inline-flex items-center text-gray-600">
+              <div class="heart text-2xl text-pink-500 mr-2" aria-hidden="true">
+                ❤️
+              </div>
+              <span class="dancing-font text-lg"
+                >27 Desember 2021 - 27 Desember 2025</span
+              >
+              <div class="heart text-2xl text-pink-500 ml-2" aria-hidden="true">
+                ❤️
+              </div>
+            </div>
+            <p class="text-gray-500 text-sm mt-2">Anniversary ke-4 kita</p>
+          </div>
+        </div>
+      </section>
+
+      <div
+        id="loveModal"
+        class="fixed inset-0 bg-black/70 flex items-center justify-center z-50 hidden p-4"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="loveModalTitle"
+        aria-hidden="true"
+      >
+        <div
+          class="bg-gradient-to-br from-white to-pink-50 rounded-2xl shadow-2xl p-6 md:p-8 max-w-xl w-full mx-2 transform transition-all duration-300 scale-95 zoom-in max-h-[90vh] overflow-y-auto"
+        >
+          <div class="text-center">
+            <div
+              class="heart text-4xl md:text-5xl text-pink-500 mb-4 md:mb-6 bounce"
+              aria-hidden="true"
+            >
+              ❤
+            </div>
+            <h3
+              id="loveModalTitle"
+              class="dancing-font text-2xl md:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-purple-500 mb-4 md:mb-6"
+            >
+              Pesan Cinta Untukmu
+            </h3>
+            <p
+              id="randomMessage"
+              class="text-gray-700 mb-6 md:mb-8 text-base md:text-lg leading-relaxed"
+              role="status"
+              aria-live="polite"
+            >
+              Pesan cinta spesial akan muncul di sini!
+            </p>
+            <button
+              id="closeModal"
+              class="bg-gradient-to-r from-pink-500 to-purple-500 hover:from-pink-600 hover:to-purple-600 text-white font-semibold py-3 px-6 md:px-8 rounded-full transition duration-300 touch-button w-full md:w-auto"
+              aria-label="Tutup modal pesan"
+            >
+              Tutup
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
